@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="Axioma banner" width="100%">
+
 # Axioma
 
 **Your LaTeX projects. Your infrastructure.**
